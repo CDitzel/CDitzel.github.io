@@ -68,6 +68,22 @@
     }
   }
 
+  // Embedded PDF poster (A0 portrait, 1:1.414, plus room for the viewer's
+  // toolbar); browsers without a PDF viewer show the fallback preview image
+  // inside the <object> instead
+  .poster-embed {
+    aspect-ratio: 1 / 1.49;
+    border: 1px solid $gray-200;
+    border-radius: 0.5rem;
+    box-shadow: 0 4px 20px $shadow-color;
+    display: block;
+    width: 100%;
+
+    img {
+      box-shadow: none;
+    }
+  }
+
   // Three highlight tiles on the home page
   .highlights {
     margin-bottom: 0.5rem;
