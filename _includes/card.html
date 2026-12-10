@@ -1,5 +1,6 @@
+{% assign card_url = post.redirect_to | default: post.url %}
 <div class="card" data-categories="{% for category in post.categories %}{{ category | downcase | strip }}|{% endfor %}">
-  <a href="{{ post.url | relative_url }}">
+  <a href="{{ card_url | relative_url }}">
     {% assign card_image = post.thumbnail | default: post.background %}
     {% if card_image %}
       <img class="card-img-top" src="{{ card_image | relative_url }}" alt="" loading="lazy">
@@ -10,7 +11,7 @@
 
   <div class="card-body position-relative">
     <h5 class="card-title">
-      <a class="stretched-link" href="{{ post.url | relative_url }}">{{ post.title | default: post.description }}</a>
+      <a class="stretched-link" href="{{ card_url | relative_url }}">{{ post.title | default: post.description }}</a>
     </h5>
 
     <h6 class="card-subtitle">{{ post.date | date: "%B %d, %Y" }}</h6>
