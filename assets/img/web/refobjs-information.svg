@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 40 940 355" width="940" height="355" role="img" aria-labelledby="t">
+  <title id="t">Information flow through a processing step: input entropy H(x), output entropy H(y), mutual information I(x,y), equivocation H(x|y) and irrelevance H(y|x)</title>
+  <rect y="40" width="940" height="355" fill="#fff"/>
+  <path d="M283,143 L75,143 L137,226 L75,308 L228,308 L248,336 L323,336 L288,290 L490,290 L557,203 L485,115 L350,115 L338,99 L248,99 Z"
+        fill="#007A94" fill-opacity="0.07" stroke="#007A94" stroke-width="2.5" stroke-linejoin="round"/>
+  <g stroke="#6c757d" stroke-width="2" stroke-dasharray="12 8" fill="none">
+    <path d="M283,143 H505"/><path d="M92,290 H288"/>
+    <path d="M485,115 H622"/><path d="M290,308 H622"/>
+  </g>
+  <g stroke="#3a4655" stroke-width="2" fill="none">
+    <path d="M300,143 C315.0,143 315.0,149 315.0,161 L315.0,202.5 C315.0,212.5 324,216.5 330,216.5 C324,216.5 315.0,220.5 315.0,230.5 L315.0,272 C315.0,284 315.0,290 300,290"/>
+    <path d="M626,115 C644.0,115 644.0,121 644.0,133 L644.0,197.5 C644.0,207.5 656,211.5 662,211.5 C656,211.5 644.0,215.5 644.0,225.5 L644.0,290 C644.0,302 644.0,308 626,308"/>
+  </g>
+  <text x="16" y="225" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="25" fill="#1d2d44">H(x)</text>
+  <text x="18" y="250" font-family="Helvetica, Arial, sans-serif" font-size="17" fill="#6c757d">input</text>
+  <text x="572" y="200" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="25" fill="#1d2d44">H(y)</text>
+  <text x="572" y="225" font-family="Helvetica, Arial, sans-serif" font-size="17" fill="#6c757d">output</text>
+  <text x="342" y="213" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="25" fill="#1d2d44">I(x,y)</text>
+  <text x="342" y="238" font-family="Helvetica, Arial, sans-serif" font-size="17" fill="#6c757d">mutual information</text>
+  <text x="232" y="80" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="25" fill="#1d2d44">H(y|x)</text>
+  <text x="318" y="80" font-family="Helvetica, Arial, sans-serif" font-size="17" fill="#6c757d">irrelevance: added, unrelated to the input</text>
+  <text x="248" y="374" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="25" fill="#1d2d44">H(x|y)</text>
+  <text x="334" y="374" font-family="Helvetica, Arial, sans-serif" font-size="17" fill="#6c757d">equivocation: input lost on the way</text>
+  <text x="680" y="196" font-family="Helvetica, Arial, sans-serif" font-size="17" fill="#6c757d">joint information</text>
+  <text x="680" y="228" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="25" fill="#1d2d44">H(x,y) = H(x) + H(y|x)</text>
+</svg>
